@@ -1,6 +1,6 @@
 <div id="header" align="center">
 
-[PETITION TO SIGN MY TREE](https://decomytree.net/t/tUx3gg)
+nvm bro sign my tree tmmr
 
  <table>
 <tr>
